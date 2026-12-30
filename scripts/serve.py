@@ -184,6 +184,9 @@ class Handler(BaseHTTPRequestHandler):
                     note=data.get("price_note","")
                     if not isinstance(note,str) or len(note)>2000: raise ValueError("Note de prix invalide")
                     pricing["price_note"]=note
+                    pricing["checked_at"]=datetime.now().date().isoformat()
+                    pricing["new_price_checked_at"]=pricing["checked_at"]
+                    pricing["used_price_checked_at"]=pricing["checked_at"]
                     pricing["price_status"]="sourced" if pricing.get("new_price_source") or pricing.get("used_price_source") else ("manual" if pricing["new_eur"] is not None or pricing["used_eur"] is not None else "unverified")
                     temporary=target.with_name(target.name+".tmp")
                     try:
