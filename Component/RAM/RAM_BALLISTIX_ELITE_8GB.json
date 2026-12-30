@@ -23,16 +23,22 @@
     "measurements": []
   },
   "pricing": {
-    "new_eur": null,
-    "used_eur": null,
+    "new_eur": 70.76,
+    "used_eur": 25,
     "acquisition_eur": 11.67,
     "shipping_eur": null,
     "new_samples": [],
     "used_samples": [],
-    "new_sample_count": 0,
-    "used_sample_count": 0,
-    "price_status": "unverified",
-    "accounting_note": "Ventilation comptable au prorata de la capacité : 8 Go sur 24 Go de RAM totale reçoivent 35 € × 8/24 = 11,67 € (arrondi au centime). Ce montant est attribué au kit pour conserver le coût RAM global à 35 € ; ce n'est pas un prix d'achat séparé constaté."
+    "new_sample_count": 1,
+    "used_sample_count": 3,
+    "price_status": "estimated",
+    "accounting_note": "Ventilation comptable au prorata de la capacité : 8 Go sur 24 Go de RAM totale reçoivent 35 € × 8/24 = 11,67 € (arrondi au centime). Ce montant est attribué au kit pour conserver le coût RAM global à 35 € ; ce n'est pas un prix d'achat séparé constaté.",
+    "new_price_source": "https://www.bestprice.gr/item/2154866419/crucial-ballistix-elite-4gb-ddr4-3000mhz-dimm.html",
+    "used_price_source": "https://www.leboncoin.fr/ck/accessoires_informatique/ram-ddr4-8-go",
+    "price_note": "Neuf d’époque : 70,76 € calculés à partir du dernier prix archivé de 35,38 € par module 4 Go × 2 ; ce n’est pas un MSRP de lancement. Occasion : estimation indicative de 25 € pour les deux modules, à partir de comparables DDR4 8 Go / 2×4 Go ; les annonces ne sont pas toutes le modèle Elite exact.",
+    "checked_at": "2026-12-30",
+    "new_price_checked_at": "2026-12-30",
+    "used_price_checked_at": "2026-12-30"
   },
   "compatibility": {
     "status": "installed",
@@ -43,6 +49,18 @@
     {
       "name": "Ballistix Elite DDR4 modules datasheet",
       "url": "https://gzhls.at/blob/ldb/2/0/9/6/7e8c32aa79a97c1afe8adba1bbcb8e36b9a2.pdf"
+    },
+    {
+      "type": "historical_price",
+      "name": "BestPrice — Ballistix Elite 4 Go DDR4-3000",
+      "url": "https://www.bestprice.gr/item/2154866419/crucial-ballistix-elite-4gb-ddr4-3000mhz-dimm.html",
+      "note": "Dernier prix archivé affiché : 35,38 € pour un module 4 Go (02/12/2025) ; ×2 pour la capacité installée."
+    },
+    {
+      "type": "used_price",
+      "name": "Leboncoin — RAM DDR4 8 Go / kits 2×4 Go",
+      "url": "https://www.leboncoin.fr/ck/accessoires_informatique/ram-ddr4-8-go",
+      "note": "Annonces comparables consultées le 30/12/2026 ; estimation indicative, pas une moyenne de ventes conclues."
     }
   ],
   "data_quality": {
@@ -54,5 +72,13 @@
       "Confirmation du placement des modules dans les slots A2/B2/A1/B1"
     ]
   },
-  "notes": "Deux modules Ballistix Elite de 4 Go chacun, soit 8 Go. Kit mélangé avec le kit CORSAIR de 16 Go. DDR4-3000/CL15 nominal ; la fréquence active et la stabilité avec quatre DIMM mixtes doivent être vérifiées. Coût attribué au prorata de capacité : 11,67 €."
+  "notes": "Deux modules Ballistix Elite de 4 Go chacun, soit 8 Go. Kit mélangé avec le kit CORSAIR de 16 Go. DDR4-3000/CL15 nominal ; la fréquence active et la stabilité avec quatre DIMM mixtes doivent être vérifiées. Coût attribué au prorata de capacité : 11,67 €.",
+  "images": [
+    {
+      "url": "https://web.serialcenter.com.py/fotos/src/1_memoria-ram-4gb-ddr4-3000mhz-crucial-ballistix-elite-ble4g4d30aeeanegro-9586.png?tiempo=1764766958",
+      "label": "Ballistix Elite DDR4-3000 — module 4 Go",
+      "view": "front",
+      "source": "Serial Center"
+    }
+  ]
 }
