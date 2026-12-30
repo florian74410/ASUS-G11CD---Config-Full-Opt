@@ -25,6 +25,21 @@ Le coût d'acquisition dans le JSON inclut le composant et les frais de transact
 
 La RAM installée est désormais identifiée dans [sa fiche JSON](../Component/RAM/RAM_24GB_BALLISTIX_CORSAIR_MIX.json) : **24 Go au total sur quatre barrettes** — 2× Ballistix Elite BLE4G4D30AEEA.K8FD de 4 Go et 2× CORSAIR VENGEANCE LED CMU16GX4M2C3000C15 de 8 Go. Les deux kits sont mélangés. Leurs références sont annoncées DDR4-3000, mais la fréquence active et la stabilité avec quatre DIMM sur le Ryzen 7 1700X restent à vérifier. Le processeur est officiellement spécifié jusqu’à DDR4-2667 ; le profil 3000 MT/s dépend du BIOS, de la carte mère et de la stabilité réelle. Pour la carte mère TUF B450M-PLUS GAMING, répartir si possible les barrettes pour avoir un module de 4 Go et un module de 8 Go sur chaque canal (12 Go par canal), afin d’équilibrer le dual-channel. ASUS recommande des modules de même latence CAS et indique que quatre DIMM peuvent demander davantage de marge thermique et de réglages.
 
+## Réglage RAM et overclocking — à faire quand la machine sera opérationnelle
+
+L'objectif est d'abord de démarrer avec des réglages stables, puis d'optimiser la mémoire sans sacrifier la fiabilité en jeu. Les deux kits sont annoncés DDR4-3000, avec des profils différents : Ballistix 4 Go CL15-16-16 et CORSAIR 8 Go CL15-17-17-35, tous deux à 1,35 V. Le CL15 est déjà correct ; il n'est pas nécessaire de chercher immédiatement des timings plus serrés.
+
+Ordre de travail prévu :
+
+1. Relever le modèle exact de carte mère, la version du BIOS et les emplacements des quatre barrettes.
+2. Démarrer avec les réglages automatiques et relever la fréquence/timings réellement appliqués.
+3. Vérifier la stabilité à la fréquence de base, puis essayer le profil DOCP/XMP si disponible.
+4. Ne tenter DDR4-3000 qu'en surveillant la stabilité : le Ryzen 7 1700X est officiellement spécifié jusqu'à DDR4-2667 et quatre DIMM de deux kits mélangés peuvent limiter la fréquence atteignable.
+5. Tester la mémoire après chaque changement ; ne modifier qu'un paramètre à la fois et revenir au dernier réglage stable en cas d'erreur, de gel ou de redémarrage.
+6. N'envisager des timings manuels plus serrés qu'une fois la fréquence stable. Priorité à la stabilité et aux performances réelles en jeu, pas au chiffre le plus élevé.
+
+Aucun overclocking ni timing optimisé n'est considéré comme réalisé à ce stade : les valeurs actives et les résultats de tests devront être relevés sur la machine réelle.
+
 ## Processeurs envisagés
 
 | Processeur | Rôle | Points à vérifier |
