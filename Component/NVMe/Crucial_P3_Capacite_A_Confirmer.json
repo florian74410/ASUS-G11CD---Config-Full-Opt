@@ -29,14 +29,33 @@
     "used_samples": [],
     "new_sample_count": 0,
     "used_sample_count": 0,
-    "price_status": "unverified"
+    "price_status": "needs_capacity",
+    "new_price_source": "https://www.bhmag.fr/actualites/crucial-continue-lancee-devoile-ssd-p3-64058",
+    "used_price_source": "https://www.leboncoin.fr/ck/accessoires_informatique/crucial-p3",
+    "price_note": "Prix volontairement non chiffrés tant que la capacité exacte et l’état SMART ne sont pas connus. Le prix de lancement varie fortement selon la capacité (500 Go, 1 To, 2 To, 4 To) ; le visuel est seulement illustratif et montre une version 1 To.",
+    "checked_at": "2026-12-30",
+    "new_price_checked_at": "2026-12-30",
+    "used_price_checked_at": "2026-12-30"
   },
   "compatibility": {
     "status": "unverified",
     "notes": "SSD Crucial P3 identifié par l'utilisateur comme faisant partie du lot acheté. Capacité exacte à relever sur l'étiquette ou dans SMART."
   },
   "asset": "",
-  "sources": [],
+  "sources": [
+    {
+      "type": "historical_price",
+      "name": "BHmag — lancement Crucial P3 et tarifs par capacité",
+      "url": "https://www.bhmag.fr/actualites/crucial-continue-lancee-devoile-ssd-p3-64058",
+      "note": "Tarifs de lancement 2022 publiés séparément pour 500 Go, 1 To, 2 To et 4 To ; capacité du SSD possédé à confirmer."
+    },
+    {
+      "type": "used_price",
+      "name": "Leboncoin — SSD Crucial P3 d’occasion",
+      "url": "https://www.leboncoin.fr/ck/accessoires_informatique/crucial-p3",
+      "note": "Annonces consultées le 30/12/2026 ; pas d’estimation retenue sans capacité confirmée."
+    }
+  ],
   "data_quality": {
     "status": "partial",
     "checked_at": "2026-12-30",
@@ -47,5 +66,13 @@
       "Prix de marché d'occasion vérifié"
     ]
   },
-  "notes": "SSD Crucial P3 (version PCIe 3.0, non P3 Plus) déclaré possédé et inclus dans le lot de 200 €. Coût d'acquisition imputé : 40 €. Capacité volontairement laissée inconnue jusqu'à vérification ; les vitesses dépendent de la capacité exacte."
+  "notes": "SSD Crucial P3 (version PCIe 3.0, non P3 Plus) déclaré possédé et inclus dans le lot de 200 €. Coût d'acquisition imputé : 40 €. Capacité volontairement laissée inconnue jusqu'à vérification ; les vitesses dépendent de la capacité exacte.",
+  "images": [
+    {
+      "url": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/396602/xlarge/SSD-Crucial-1TB-Nvme-Pcie-Leitura-3500MB-s-Gravacao-3000MB-s-P3-Ct1000p3SSD8_1757941176.jpg",
+      "label": "Crucial P3 — visuel de gamme, capacité non confirmée",
+      "view": "front",
+      "source": "KaBuM"
+    }
+  ]
 }
