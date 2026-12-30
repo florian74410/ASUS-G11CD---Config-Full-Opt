@@ -23,7 +23,7 @@ Le coût d'acquisition dans le JSON inclut le composant et les frais de transact
 
 ## Mémoire vive actuelle
 
-La RAM installée est désormais identifiée dans [sa fiche JSON](../Component/RAM/RAM_24GB_BALLISTIX_CORSAIR_MIX.json) : **24 Go au total sur quatre barrettes** — 2× Ballistix Elite BLE4G4D30AEEA.K8FD de 4 Go et 2× CORSAIR VENGEANCE LED CMU16GX4M2C3000C15 de 8 Go. Les deux kits sont mélangés. Leurs références sont annoncées DDR4-3000, mais la fréquence active et la stabilité avec quatre DIMM sur le Ryzen 7 1700X restent à vérifier. Le processeur est officiellement spécifié jusqu’à DDR4-2667 ; le profil 3000 MT/s dépend du BIOS, de la carte mère et de la stabilité réelle.
+La RAM installée est désormais identifiée dans [sa fiche JSON](../Component/RAM/RAM_24GB_BALLISTIX_CORSAIR_MIX.json) : **24 Go au total sur quatre barrettes** — 2× Ballistix Elite BLE4G4D30AEEA.K8FD de 4 Go et 2× CORSAIR VENGEANCE LED CMU16GX4M2C3000C15 de 8 Go. Les deux kits sont mélangés. Leurs références sont annoncées DDR4-3000, mais la fréquence active et la stabilité avec quatre DIMM sur le Ryzen 7 1700X restent à vérifier. Le processeur est officiellement spécifié jusqu’à DDR4-2667 ; le profil 3000 MT/s dépend du BIOS, de la carte mère et de la stabilité réelle. Pour la carte mère TUF B450M-PLUS GAMING, répartir si possible les barrettes pour avoir un module de 4 Go et un module de 8 Go sur chaque canal (12 Go par canal), afin d’équilibrer le dual-channel. ASUS recommande des modules de même latence CAS et indique que quatre DIMM peuvent demander davantage de marge thermique et de réglages.
 
 ## Processeurs envisagés
 
