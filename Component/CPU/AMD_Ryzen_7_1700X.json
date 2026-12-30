@@ -21,16 +21,49 @@
     "measurements": []
   },
   "pricing": {
-    "new_eur": null,
-    "used_eur": null,
+    "new_eur": 440,
+    "used_eur": 40,
     "acquisition_eur": 30,
-    "shipping_eur": null
+    "shipping_eur": null,
+    "new_price_source": "https://www.golem.de/news/amd-ryzen-7-1700x-und-1700-im-test-acht-kerne-fuer-350-euro-sind-verlockend-1704-126931.html",
+    "used_price_source": "https://www.leboncoin.fr/ck/ordinateurs/ryzen-7-1700x",
+    "price_note": "Neuf d’époque : prix de lancement européen rapporté à environ 440 € en 2017. Occasion : estimation centrale de 40 €, basée sur des annonces récentes observées autour de 30–50 € (dont plusieurs Ryzen 7 1700X). Prix d’annonces, pas de transactions conclues.",
+    "price_status": "estimated",
+    "new_sample_count": 1,
+    "used_sample_count": 3,
+    "checked_at": "2026-12-30",
+    "new_price_checked_at": "2026-12-30",
+    "used_price_checked_at": "2026-12-30"
   },
   "compatibility": {
     "status": "installed",
     "notes": "CPU actuel signalé; vérifier version BIOS avant mise à niveau"
   },
-  "sources": [],
+  "sources": [
+    {
+      "type": "historical_price",
+      "name": "Golem.de — prix de lancement Ryzen 7 1700X",
+      "url": "https://www.golem.de/news/amd-ryzen-7-1700x-und-1700-im-test-acht-kerne-fuer-350-euro-sind-verlockend-1704-126931.html",
+      "note": "Prix de lancement européen rapporté : 440 €, article de 2017."
+    },
+    {
+      "type": "used_price",
+      "name": "Leboncoin — annonces Ryzen 7 1700X",
+      "url": "https://www.leboncoin.fr/ck/ordinateurs/ryzen-7-1700x",
+      "note": "Échantillon d’annonces consulté le 30/12/2026 ; fourchette observée autour de 30–50 €."
+    }
+  ],
   "asset": "",
-  "notes": "Caractéristiques constructeur à vérifier et compléter, benchmarks non renseignés. Prix d'acquisition attribué au sein du lot global de 200 € : 30 €."
+  "notes": "Caractéristiques constructeur à vérifier et compléter, benchmarks non renseignés. Prix d'acquisition attribué au sein du lot global de 200 € : 30 €.",
+  "images": [
+    {
+      "url": "https://http2.mlstatic.com/D_Q_NP_2X_988867-MLA41937306988_052020-P.webp",
+      "label": "AMD Ryzen 7 1700X — photo du processeur",
+      "view": "front",
+      "source": "Mercado Livre"
+    }
+  ],
+  "data_quality": {
+    "checked_at": "2026-12-30"
+  }
 }
