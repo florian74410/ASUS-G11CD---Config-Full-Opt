@@ -118,7 +118,7 @@ function openDetail(id){
  const p=price(d),raw=d._photos||(d._photo?[d._photo]:[]);
  activeGallery=raw.map((v,i)=>typeof v==="string"?{url:v,label:viewNames[i]||"Vue "+(i+1)}:v).filter(v=>v.url);
  galleryIndex=0;galleryZoom=1;galleryMode="photos";
- const sourceLinks=(d.sources||[]).map((x,i)=>{const url=typeof x==="string"?x:x.url;return typeof url==="string"&&(url.startsWith("https://")||url.startsWith("http://"))?'<a href="'+esc(url)+'" rel="noopener noreferrer" target="_blank">Source '+(i+1)+' ↗</a>':""}).join(" ");
+ const sourceLinks=(d.sources||[]).map((x,i)=>{const url=typeof x==="string"?x:x.url;const label=typeof x==="string"?"Source "+(i+1):(x.name||x.type||"Source "+(i+1));return typeof url==="string"&&(url.startsWith("https://")||url.startsWith("http://"))?'<a href="'+esc(url)+'" rel="noopener noreferrer" target="_blank">'+esc(label)+' ↗</a>':""}).join(" ");
  const pricing=[["Neuf d’époque",p.new_eur],["Occasion estimée",p.used_eur],["Acquisition",p.acquisition_eur],["Livraison",p.shipping_eur]].map(([k,v])=>'<div class="tech-price"><small>'+k+'</small><strong>'+esc(euros(v))+'</strong></div>').join("");const priceAudit='<p class="muted price-audit">Analyse des prix : '+esc(p.checked_at||"Non datée")+' · Neuf : '+esc(p.new_price_checked_at||p.checked_at||"—")+' · Occasion : '+esc(p.used_price_checked_at||p.checked_at||"—")+(p.price_note?'<br>'+esc(p.price_note):"")+'</p>';
  const thumb=activeGallery.map((entry,i)=>'<button class="gallery-thumb" type="button" data-index="'+i+'" aria-label="Voir '+esc(entry.label)+'"><img src="'+esc(entry.url)+'" alt="" loading="lazy"><span>'+esc(entry.label)+'</span></button>').join("");
  $("modal-content").innerHTML=
