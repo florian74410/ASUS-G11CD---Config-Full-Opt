@@ -116,7 +116,8 @@
     `;
   }
 
-  projectButton.addEventListener("click", () => {
+  projectButton.addEventListener("click", event => {
+    event.stopImmediatePropagation();
     if (typeof navigate === "function") navigate("project");
     section.classList.remove("hidden");
     const title = document.getElementById("title");
