@@ -153,6 +153,49 @@ class Handler(BaseHTTPRequestHandler):
             status,body,headers=config_result
             return self.send_json(status,body,headers)
         path=urlsplit(self.path).path
+        if path=="/api/components/pricing":
+            if self.headers.get("Origin") not in (None,"http://127.0.0.1:"+str(self.server.server_port),"http://localhost:"+str(self.server.server_port)):
+                return self.send_json(403,{"error":"Origine interdite"})
+            try:
+                size=int(self.headers.get("Content-Length","0"))
+                if size<=0 or size>16384: return self.send_json(413,{"error":"Taille invalide"})
+                data=json.loads(self.rfile.read(size))
+                relative=data.get("path")
+                if not isinstance(relative,str) or not relative.startswith("Component/") or not relative.endswith(".json"):
+                    return self.send_json(400,{"error":"Chemin de fiche composant invalide"})
+                target=(ROOT/relative).resolve()
+                if not target.is_relative_to((ROOT/"Component").resolve()) or not target.is_file():
+                    return self.send_json(404,{"error":"Fiche composant introuvable"})
+                def valid_price(key):
+                    value=data.get(key)
+                    if value in ("",None): return None
+                    if type(value) not in (int,float) or not 0<=value<=10000000: raise ValueError("Montant invalide: "+key)
+                    return round(float(value),2)
+                with STORE_LOCK:
+                    obj=json.loads(target.read_text(encoding="utf-8"))
+                    pricing=obj.setdefault("pricing",{})
+                    pricing["new_eur"]=valid_price("new_eur")
+                    pricing["used_eur"]=valid_price("used_eur")
+                    for key in ("new_price_source","used_price_source"):
+                        value=data.get(key,"")
+                        if not isinstance(value,str) or len(value)>1000 or (value and urlparse(value).scheme not in ("https","http")):
+                            raise ValueError("URL de source invalide: "+key)
+                        pricing[key]=value or None
+                    note=data.get("price_note","")
+                    if not isinstance(note,str) or len(note)>2000: raise ValueError("Note de prix invalide")
+                    pricing["price_note"]=note
+                    pricing["price_status"]="sourced" if pricing.get("new_price_source") or pricing.get("used_price_source") else ("manual" if pricing["new_eur"] is not None or pricing["used_eur"] is not None else "unverified")
+                    temporary=target.with_name(target.name+".tmp")
+                    try:
+                        temporary.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+                        os.replace(temporary,target)
+                    finally:
+                        temporary.unlink(missing_ok=True)
+                return self.send_json(200,{"ok":True,"path":relative,"pricing":pricing})
+            except (ValueError,json.JSONDecodeError) as e:
+                return self.send_json(400,{"error":str(e)})
+            except Exception:
+                return self.send_json(500,{"error":"Erreur d’enregistrement des prix"})
         if path!="/api/listings" and not re.fullmatch(r"/api/listings/LST-[A-F0-9]{12}",path):
             return self.send_json(404,{"error":"Route inconnue"})
         if self.headers.get("Origin") not in (None,"http://127.0.0.1:"+str(self.server.server_port),"http://localhost:"+str(self.server.server_port)):

@@ -13,12 +13,13 @@ python3 scripts/serve.py
 Ouvrir **http://127.0.0.1:8765** dans Firefox. Pour arrêter : `Ctrl+C`.
 
 - Tableau de bord : compteurs, budget et répartition par catégorie
-- Inventaire : tous les composants, recherche et filtres
+- Inventaire : tous les composants, recherche et filtres ; bouton « Modifier » pour saisir le prix neuf d’époque, l’estimation d’occasion et leurs sources directement dans la fiche JSON locale
 - Budget : acquisitions réelles et frais de livraison, sans confondre avec les offres
 - **Projet & montage** : suivi du watercooling, préparation du montage dans le G11CD et évolutions CPU envisagées
 - **Achats à installer** : composants achetés mais dont le montage n'est pas encore confirmé ; la RAM actuelle est signalée comme « à identifier » tant que ses références ne sont pas vérifiées
 - Une page par catégorie : CPU, GPU, Motherboard, NVMe, SDD, PSU, Extra, Case, RAM, Cooling
 - Clic sur un composant : caractéristiques, benchmarks, FPS, sources, prix et compatibilité
+- **Prix neufs d’époque** : le champ `pricing.new_eur` est réservé au prix de lancement neuf ; `pricing.used_eur` correspond à une estimation d’occasion. Les champs peuvent rester vides si aucune source fiable n’est disponible.
 - **Actualiser les JSON** : recharge toutes les fiches immédiatement, sans refaire le classeur
 - Toute photo dans `Assets/<Categorie>/<Nom_du_JSON>.jpg` ou `.png` s'affiche automatiquement
 
