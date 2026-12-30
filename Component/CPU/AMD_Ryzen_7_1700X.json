@@ -23,7 +23,7 @@
   "pricing": {
     "new_eur": null,
     "used_eur": null,
-    "acquisition_eur": null,
+    "acquisition_eur": 50,
     "shipping_eur": null
   },
   "compatibility": {
@@ -32,5 +32,5 @@
   },
   "sources": [],
   "asset": "",
-  "notes": "Caractéristiques constructeur à vérifier et compléter, benchmarks non renseignés."
+  "notes": "Caractéristiques constructeur à vérifier et compléter, benchmarks non renseignés. Prix d'acquisition communiqué : 50 €."
 }
