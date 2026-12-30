@@ -29,7 +29,7 @@ function openPriceEditor(id){
  const d=state.items.find(x=>x.id===id);if(!d)return;
  const p=price(d);
  const field=(name,label,value,type="number")=>'<div class="price-edit-field"><label for="price-'+name+'">'+label+'</label><input id="price-'+name+'" name="'+name+'" type="'+type+'" '+(type==="number"?'min="0" step="0.01"':'')+' value="'+esc(value??"")+'" '+(type==="url"?'placeholder="https://..."':'placeholder="Laisser vide si inconnu"')+'></div>';
- $("modal-content").innerHTML='<div class="component-breadcrumb">Inventaire / Prix</div><h2>Modifier les prix — '+esc(d.full_name)+'</h2><p class="muted">Les montants sont enregistrés dans la fiche JSON locale. « Neuf d’époque » désigne le prix de lancement neuf, pas le prix neuf actuel. Une valeur inconnue reste vide.</p><form id="price-edit-form" class="market-form">'+
+ $("modal-content").innerHTML='<div class="component-breadcrumb">Inventaire / Prix</div><h2>Modifier les prix — '+esc(d.full_name)+'</h2><p class="muted">Les montants sont enregistrés dans la fiche JSON locale. « Neuf d’époque » désigne le prix de lancement neuf, pas le prix neuf actuel. Une valeur inconnue reste vide. La date d’analyse sera actualisée automatiquement à l’enregistrement.</p><form id="price-edit-form" class="market-form">'+
  field("new_eur","Prix neuf d’époque (€)",p.new_eur)+field("used_eur","Estimation d’occasion (€)",p.used_eur)+
  field("new_price_source","Source du prix neuf d’époque",p.new_price_source,"url")+
  field("used_price_source","Source de l’estimation d’occasion",p.used_price_source,"url")+
