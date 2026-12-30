@@ -16,9 +16,9 @@ Ouvrir **http://127.0.0.1:8765** dans Firefox. Pour arrêter : `Ctrl+C`.
 - Inventaire : tous les composants, recherche et filtres ; bouton « Modifier » pour saisir le prix neuf d’époque, l’estimation d’occasion et leurs sources directement dans la fiche JSON locale
 - Budget : acquisitions réelles et frais de livraison, sans confondre avec les offres
 - **Projet & montage** : suivi du watercooling, préparation du montage dans le G11CD et évolutions CPU envisagées
-- **Achats à installer** : composants achetés mais dont le montage n'est pas encore confirmé ; la RAM installée est documentée : 24 Go sur 4 barrettes (2× Ballistix Elite 4 Go + 2× CORSAIR VENGEANCE LED 8 Go), fréquence réellement appliquée à vérifier
+- **Achats à installer** : composants achetés mais dont le montage n'est pas encore confirmé ; la RAM installée est documentée en deux fiches distinctes : Ballistix Elite 8 Go (2×4 Go) et CORSAIR VENGEANCE LED 16 Go (2×8 Go), soit 24 Go sur 4 barrettes ; fréquence réellement appliquée à vérifier
 - **Inventaire possédé** : CPU, carte mère, RAM, Crucial P3 NVMe (capacité à confirmer) et alimentation Cooler Master 600 W sont enregistrés comme installés/possédés ; le tableau de bord et le budget lisent leurs fiches JSON automatiquement.
-- **Lot de 200 €** : ventilation comptable attribuée — carte mère 70 €, CPU 30 €, RAM 35 €, NVMe 40 €, alimentation 25 €. Total du lot conservé à 200 €.
+- **Lot de 200 €** : ventilation comptable attribuée — carte mère 70 €, CPU 30 €, RAM 35 € (17,50 € attribués comptablement à chaque kit), NVMe 40 €, alimentation 25 €. Total du lot conservé à 200 €.
 - Une page par catégorie : CPU, GPU, Motherboard, NVMe, SDD, PSU, Extra, Case, RAM, Cooling
 - Clic sur un composant : caractéristiques, benchmarks, FPS, sources, prix et compatibilité
 - **Prix neufs d’époque** : le champ `pricing.new_eur` est réservé au prix de lancement neuf ; `pricing.used_eur` correspond à une estimation d’occasion. Les champs peuvent rester vides si aucune source fiable n’est disponible.
