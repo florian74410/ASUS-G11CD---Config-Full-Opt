@@ -15,12 +15,19 @@ Ouvrir **http://127.0.0.1:8765** dans Firefox. Pour arrêter : `Ctrl+C`.
 - Tableau de bord : compteurs, budget et répartition par catégorie
 - Inventaire : tous les composants, recherche et filtres
 - Budget : acquisitions réelles et frais de livraison, sans confondre avec les offres
+- **Projet & montage** : suivi du watercooling, préparation du montage dans le G11CD et évolutions CPU envisagées
 - Une page par catégorie : CPU, GPU, Motherboard, NVMe, SDD, PSU, Extra, Case, RAM, Cooling
 - Clic sur un composant : caractéristiques, benchmarks, FPS, sources, prix et compatibilité
 - **Actualiser les JSON** : recharge toutes les fiches immédiatement, sans refaire le classeur
 - Toute photo dans `Assets/<Categorie>/<Nom_du_JSON>.jpg` ou `.png` s'affiche automatiquement
 
 Le serveur n'écoute que sur **127.0.0.1** par défaut. L'interface n'envoie aucune donnée à un service tiers.
+
+## 📦 Source de vérité et projet watercooling
+
+Les JSON de `Component/` sont la seule source de vérité pour le catalogue et le budget. La fiche de l'**ARCTIC Liquid Freezer II 240 RGB** est dans [Component/Cooling/arctic-liquid-freezer-ii-240-rgb.json](Component/Cooling/arctic-liquid-freezer-ii-240-rgb.json). Le plan d'installation, les vérifications et les options CPU sont documentés dans [docs/projet-watercooling-g11cd.md](docs/projet-watercooling-g11cd.md). L'achat est enregistré séparément dans [docs/achats-materiel.md](docs/achats-materiel.md).
+
+L'installation dans le châssis n'est pas encore validée. Les dimensions, la fixation AM4, l'état du watercooling et les éventuelles modifications du boîtier doivent être vérifiés avant toute découpe.
 
 ## 📊 Export Excel facultatif
 
