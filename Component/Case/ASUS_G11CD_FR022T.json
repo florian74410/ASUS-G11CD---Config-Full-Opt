@@ -23,7 +23,7 @@
   "pricing": {
     "new_eur": null,
     "used_eur": null,
-    "acquisition_eur": null,
+    "acquisition_eur": 30,
     "shipping_eur": null
   },
   "compatibility": {
@@ -32,5 +32,5 @@
   },
   "sources": [],
   "asset": "",
-  "notes": "Panneau latéral ouvrant et projet écran ESP32 tactile."
+  "notes": "Panneau latéral ouvrant et projet écran ESP32 tactile. Prix d'acquisition communiqué : 30 €."
 }
