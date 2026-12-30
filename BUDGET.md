@@ -1,10 +1,35 @@
 # Budget G11CD
 
+## Lot de composants — 200 € au total
+
+Le lot initial de 200 € comprend cinq composants. Le prix est réparti dans les fiches JSON pour permettre le suivi du coût par pièce, sans modifier le total réellement payé.
+
+| Composant | Acquisition attribuée |
+| --- | ---: |
+| Carte mère ASUS TUF B450M-PLUS GAMING | 70,00 € |
+| CPU AMD Ryzen 7 1700X | 30,00 € |
+| RAM DDR4 24 Go (4 barrettes) | 35,00 € |
+| SSD Crucial P3 NVMe — capacité à confirmer | 40,00 € |
+| Alimentation Cooler Master RS-600-ACAB-B1 600 W | 25,00 € |
+| **Total du lot** | **200,00 €** |
+
+Cette ventilation est une répartition comptable convenue, pas une preuve du prix de revente de chaque pièce. Les estimations de marché restent dans les champs distincts `used_eur` et `new_eur`.
+
+## Autres achats connus
+
+| Achat | Total |
+| --- | ---: |
+| Boîtier ASUS G11CD | 30,00 € |
+| ARCTIC Liquid Freezer II 240 RGB, frais compris | 29,19 € |
+| **Total connu du projet** | **259,19 €** |
+
+Le total de 259,19 € comprend le lot de 200 €, le boîtier à 30 € et le watercooling à 29,19 €. Il ne faut pas ajouter à nouveau le prix du NVMe : il est déjà inclus dans le lot.
+
 Dans `Configuration.xlsx` :
 
 - **Sous-total hors livraison :** somme des acquisitions connues.
 - **Livraison :** uniquement associée aux acquisitions connues.
-- **Total :** acquisitions connues + ports associés.
-- **Estimation :** prix occasion sinon prix neuf pour les références ayant des données; ne représente **pas** une commande.
+- **Total :** acquisitions connues + frais associés.
+- **Estimation :** prix occasion sinon prix neuf pour les références ayant des données ; ne représente **pas** une commande.
 
-Une valeur manquante reste vide, jamais « 0 € ». Les pièces déjà installées ne sont pas présumées gratuites, leur coût historique reste inconnu tant que non renseigné.
+Une valeur manquante reste vide, jamais « 0 € ». Les JSON de `Component/` restent la source de vérité pour le tableau de bord et l'export Excel.
