@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.1",
+  "id": "Crucial_P3_Capacite_A_Confirmer",
+  "category": "NVMe",
+  "manufacturer": "Crucial",
+  "model": "P3 (capacité à confirmer)",
+  "full_name": "Crucial P3 NVMe — capacité à confirmer",
+  "status": "installed",
+  "label": "",
+  "segment": "",
+  "specifications": {
+    "capacity_gb": null,
+    "form_factor": "M.2 2280",
+    "pcie_gen": 3,
+    "sequential_read_mbs": null,
+    "sequential_write_mbs": null
+  },
+  "performance": {
+    "benchmarks": [],
+    "gaming_fps": [],
+    "measurements": []
+  },
+  "pricing": {
+    "new_eur": null,
+    "used_eur": null,
+    "acquisition_eur": 40,
+    "shipping_eur": null,
+    "new_samples": [],
+    "used_samples": [],
+    "new_sample_count": 0,
+    "used_sample_count": 0,
+    "price_status": "unverified"
+  },
+  "compatibility": {
+    "status": "unverified",
+    "notes": "SSD Crucial P3 identifié par l'utilisateur comme faisant partie du lot acheté. Capacité exacte à relever sur l'étiquette ou dans SMART."
+  },
+  "asset": "",
+  "sources": [],
+  "data_quality": {
+    "status": "partial",
+    "checked_at": "2026-12-30",
+    "missing": [
+      "Capacité exacte",
+      "Référence complète",
+      "État SMART / santé du SSD",
+      "Prix de marché d'occasion vérifié"
+    ]
+  },
+  "notes": "SSD Crucial P3 (version PCIe 3.0, non P3 Plus) déclaré possédé et inclus dans le lot de 200 €. Coût d'acquisition imputé : 40 €. Capacité volontairement laissée inconnue jusqu'à vérification ; les vitesses dépendent de la capacité exacte."
+}
