@@ -8,7 +8,8 @@ Le lot initial de 200 € comprend cinq composants. Le prix est réparti dans le
 | --- | ---: |
 | Carte mère ASUS TUF B450M-PLUS GAMING | 70,00 € |
 | CPU AMD Ryzen 7 1700X | 30,00 € |
-| RAM DDR4 24 Go (4 barrettes) | 35,00 € |
+| Ballistix Elite DDR4 8 Go (2×4 Go) — attribution comptable | 17,50 € |
+| CORSAIR VENGEANCE LED DDR4 16 Go (2×8 Go) — attribution comptable | 17,50 € |
 | SSD Crucial P3 NVMe — capacité à confirmer | 40,00 € |
 | Alimentation Cooler Master RS-600-ACAB-B1 600 W | 25,00 € |
 | **Total du lot** | **200,00 €** |
