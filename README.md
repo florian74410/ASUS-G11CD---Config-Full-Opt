@@ -23,7 +23,8 @@ Ouvrir **http://127.0.0.1:8765** dans Firefox. Pour arrêter : `Ctrl+C`.
 - Clic sur un composant : caractéristiques, benchmarks, FPS, sources, prix et compatibilité
 - **Prix neufs d’époque** : le champ `pricing.new_eur` est réservé au prix de lancement neuf ; `pricing.used_eur` correspond à une estimation d’occasion. Les champs peuvent rester vides si aucune source fiable n’est disponible.
 - **Actualiser les JSON** : recharge toutes les fiches immédiatement, sans refaire le classeur
-- Toute photo dans `Assets/<Categorie>/<Nom_du_JSON>.jpg` ou `.png` s'affiche automatiquement
+- Les photos locales dans `Assets/<Categorie>/` sont détectées automatiquement ; les fiches peuvent aussi référencer des photos produit externes via `images[]` (URL, libellé et source).
+- Les champs de prix peuvent inclure `new_price_source`, `used_price_source`, `price_note` et `checked_at` / `new_price_checked_at` / `used_price_checked_at`. La date affichée correspond à la dernière analyse ou modification des prix, pas à la date historique du prix neuf.
 
 Le serveur n'écoute que sur **127.0.0.1** par défaut. L'interface n'envoie aucune donnée à un service tiers.
 
