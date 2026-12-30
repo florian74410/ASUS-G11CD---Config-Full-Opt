@@ -25,18 +25,18 @@
   "pricing": {
     "new_eur": null,
     "used_eur": null,
-    "acquisition_eur": 17.5,
+    "acquisition_eur": 11.67,
     "shipping_eur": null,
     "new_samples": [],
     "used_samples": [],
     "new_sample_count": 0,
     "used_sample_count": 0,
     "price_status": "unverified",
-    "accounting_note": "17,50 € attribués à titre de ventilation comptable du coût RAM global de 35 € inclus dans le lot de 200 €. Ce n'est pas un prix d'achat séparé constaté."
+    "accounting_note": "Ventilation comptable au prorata de la capacité : 8 Go sur 24 Go de RAM totale reçoivent 35 € × 8/24 = 11,67 € (arrondi au centime). Ce montant est attribué au kit pour conserver le coût RAM global à 35 € ; ce n'est pas un prix d'achat séparé constaté."
   },
   "compatibility": {
     "status": "installed",
-    "notes": "Deux modules Ballistix Elite de 4 Go chacun, soit 8 Go. Kit mélangé avec le kit CORSAIR de 16 Go. DDR4-3000/CL15 nominal ; la fréquence active et la stabilité avec quatre DIMM mixtes doivent être vérifiées. Coût attribué 17,50 € uniquement pour conserver la somme globale RAM à 35 €."
+    "notes": "Deux modules Ballistix Elite de 4 Go chacun, soit 8 Go. Kit mélangé avec le kit CORSAIR de 16 Go. DDR4-3000/CL15 nominal ; la fréquence active et la stabilité avec quatre DIMM mixtes doivent être vérifiées. Coût attribué au prorata de capacité : 11,67 €."
   },
   "asset": "",
   "sources": [
@@ -54,5 +54,5 @@
       "Confirmation du placement des modules dans les slots A2/B2/A1/B1"
     ]
   },
-  "notes": "Deux modules Ballistix Elite de 4 Go chacun, soit 8 Go. Kit mélangé avec le kit CORSAIR de 16 Go. DDR4-3000/CL15 nominal ; la fréquence active et la stabilité avec quatre DIMM mixtes doivent être vérifiées. Coût attribué 17,50 € uniquement pour conserver la somme globale RAM à 35 €."
+  "notes": "Deux modules Ballistix Elite de 4 Go chacun, soit 8 Go. Kit mélangé avec le kit CORSAIR de 16 Go. DDR4-3000/CL15 nominal ; la fréquence active et la stabilité avec quatre DIMM mixtes doivent être vérifiées. Coût attribué au prorata de capacité : 11,67 €."
 }
