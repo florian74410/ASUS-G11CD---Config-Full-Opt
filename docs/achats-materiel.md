@@ -4,6 +4,7 @@ Registre des achats réellement effectués pour le projet ASUS G11CD. Les coûts
 
 ## ARCTIC Liquid Freezer II 240 RGB
 
+- **Nom exact du produit :** ARCTIC Liquid Freezer II 240 RGB
 - **Catégorie :** refroidissement CPU, watercooling AIO
 - **Format :** radiateur 240 mm
 - **Éclairage :** RGB (selon l'annonce)
@@ -25,5 +26,4 @@ Registre des achats réellement effectués pour le projet ASUS G11CD. Les coûts
 | Livraison Mondial Relay | 7,49 € |
 | **Total payé** | **29,19 €** |
 
-**Note :** la référence exacte fournie dans l'annonce est *ARCTIC Liquid Freezer II 240 RGB*. Ne pas la confondre avec le Liquid Freezer III. Les caractéristiques sont celles rapportées par l'annonce et n'ont pas été vérifiées physiquement.
-
+**Précision :** il s'agit bien du modèle *ARCTIC Liquid Freezer II 240 RGB* (série II), et non du Liquid Freezer III. Les caractéristiques sont celles rapportées par l'annonce et n'ont pas été vérifiées physiquement.
