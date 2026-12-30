@@ -1,0 +1,66 @@
+# Projet watercooling — ASUS G11CD
+
+## Objectif
+
+Préparer l'installation du **ARCTIC Liquid Freezer II 240 RGB** acheté d'occasion pour refroidir le Ryzen 7 1700X actuel, tout en gardant ouverte une évolution AM4 vers un Ryzen 5 5600X ou un Ryzen 7 5700X3D.
+
+> **État actuel : acheté, installation non réalisée.** Aucune compatibilité physique avec le châssis n'est encore confirmée. Ne pas découper le boîtier avant d'avoir relevé les dimensions et testé les emplacements.
+
+## Matériel et coût confirmé
+
+La fiche structurée de référence est [Component/Cooling/arctic-liquid-freezer-ii-240-rgb.json](../Component/Cooling/arctic-liquid-freezer-ii-240-rgb.json). Elle est la source de vérité pour le catalogue et le budget.
+
+- Modèle exact : **ARCTIC Liquid Freezer II 240 RGB** (série II, pas série III).
+- Format annoncé : radiateur 240 mm.
+- Achat d'occasion Leboncoin.
+- Prix du composant : 20,00 €.
+- Frais de transaction sécurisée : 1,70 €.
+- Livraison Mondial Relay : 7,49 €.
+- **Total payé : 29,19 €**.
+- Compatibilité AM4/AM5 et RGB rapportés par l'annonce ; accessoires et état réel à vérifier.
+
+Le coût d'acquisition dans le JSON inclut le composant et les frais de transaction (21,70 €), tandis que la livraison est enregistrée séparément (7,49 €). Cela permet au tableau de bord de calculer le total payé de 29,19 € sans présenter les frais de transaction comme de la livraison.
+
+## Processeurs envisagés
+
+| Processeur | Rôle | Points à vérifier |
+| --- | --- | --- |
+| AMD Ryzen 7 1700X | CPU actuel | Tester les températures et la stabilité après montage. |
+| AMD Ryzen 5 5600X | Évolution possible | Confirmer la référence exacte de la carte mère et le BIOS compatible. |
+| AMD Ryzen 7 5700X3D | Cible gaming AM4 éventuelle | Confirmer le support BIOS/carte mère avant achat ; surveiller les températures en charge. |
+
+Les processeurs futurs sont des pistes, pas des achats confirmés. Le TDP seul ne permet pas de prédire exactement les températures.
+
+## Plan d'installation
+
+### Avant d'ouvrir ou de modifier le châssis
+
+- [ ] Photographier l'intérieur du G11CD et relever la référence exacte de la carte mère.
+- [ ] Mesurer les espaces disponibles en façade et en partie supérieure.
+- [ ] Vérifier les dimensions complètes du radiateur, des ventilateurs et leur épaisseur cumulée.
+- [ ] Vérifier les conflits possibles avec la carte mère, la RAM, l'alimentation, les câbles et les baies.
+- [ ] Confirmer que le kit de fixation AMD AM4 est présent et adapté.
+- [ ] Contrôler visuellement les tuyaux, le radiateur, le bloc-pompe, les ventilateurs, les connecteurs et toute trace de fuite ou de corrosion.
+- [ ] Faire un montage à blanc sans découpe et définir un cheminement de tuyaux sans pliure serrée.
+
+### Si aucune position ne convient
+
+- [ ] Comparer d'abord un support ou une fixation réversible avec une découpe.
+- [ ] Vérifier que toute modification conserve la rigidité du châssis et ne crée pas d'arêtes dangereuses.
+- [ ] Démonter et protéger complètement les composants avant tout travail sur le métal ; aucun copeau ne doit rester dans le PC.
+- [ ] Ne pas couper tant que les mesures et la position finale ne sont pas validées.
+
+### Après montage
+
+- [ ] Vérifier les branchements de la pompe et des ventilateurs selon la notice du modèle exact.
+- [ ] Démarrer et vérifier l'absence de bruit mécanique anormal et de fuite.
+- [ ] Contrôler les températures au repos puis en charge progressive avec un outil de surveillance.
+- [ ] Noter température ambiante, logiciel, durée de test et résultats ; arrêter le test si les températures deviennent anormales.
+- [ ] Vérifier que le flux d'air du boîtier reste suffisant.
+
+## Règles de tenue des données
+
+- Le JSON dans Component/Cooling/ est la source de vérité du composant ; Configuration.xlsx est un export régénérable.
+- Ne pas inventer de prix de marché, de mesures thermiques ou d'accessoires inclus.
+- L'état reste purchased jusqu'à l'installation physique ; ne passer à installed qu'après montage confirmé.
+- Ajouter les mesures réelles et les photos du montage seulement lorsqu'elles seront disponibles.
