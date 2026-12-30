@@ -41,12 +41,13 @@ Le CPU, la carte mère, la RAM, le SSD NVMe et l'alimentation ont été achetés
 | --- | ---: |
 | ASUS TUF B450M-PLUS GAMING | 70,00 € |
 | AMD Ryzen 7 1700X | 30,00 € |
-| RAM DDR4 24 Go (2× Ballistix 4 Go + 2× CORSAIR 8 Go) | 35,00 € |
+| Ballistix Elite DDR4 8 Go (2×4 Go) — attribution comptable | 17,50 € |
+| CORSAIR VENGEANCE LED DDR4 16 Go (2×8 Go) — attribution comptable | 17,50 € |
 | Crucial P3 NVMe (capacité à confirmer) | 40,00 € |
 | Cooler Master RS-600-ACAB-B1 600 W | 25,00 € |
 | **Total du lot** | **200,00 €** |
 
-Il s'agit d'une ventilation comptable du prix global payé, et non de cinq prix d'achat séparés. Le SSD Crucial P3 est déjà compris dans ces 200 € : ne pas le compter une seconde fois. Sa capacité exacte reste à confirmer.
+Il s'agit d'une ventilation comptable du prix global payé, et non de prix d'achat séparés. Le coût RAM global de 35 € est réparti à titre comptable à parts égales (17,50 € par kit) uniquement pour séparer les fiches dans le tableau de bord. Le SSD Crucial P3 est déjà compris dans ces 200 € : ne pas le compter une seconde fois. Sa capacité exacte reste à confirmer.
 
 ## Récapitulatif des dépenses connues
 
