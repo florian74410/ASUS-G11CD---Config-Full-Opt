@@ -21,6 +21,10 @@ La fiche structurée de référence est [Component/Cooling/arctic-liquid-freezer
 
 Le coût d'acquisition dans le JSON inclut le composant et les frais de transaction (21,70 €), tandis que la livraison est enregistrée séparément (7,49 €). Cela permet au tableau de bord de calculer le total payé de 29,19 € sans présenter les frais de transaction comme de la livraison.
 
+## Mémoire vive actuelle
+
+La configuration actuelle ne contient pas encore de fiche fiable pour la RAM installée : capacité totale, nombre de barrettes, fréquence et référence exacte sont **à identifier**. Ne pas déduire ces informations des neuf références RAM du catalogue, qui sont des fiches de composants candidates et ne prouvent pas ce qui est monté dans le PC. Compléter cette section après vérification sur la machine.
+
 ## Processeurs envisagés
 
 | Processeur | Rôle | Points à vérifier |
