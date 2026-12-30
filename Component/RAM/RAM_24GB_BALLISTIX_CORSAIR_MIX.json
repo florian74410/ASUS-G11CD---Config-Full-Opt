@@ -15,7 +15,7 @@
     "current_speed_mts": null,
     "cas_latency_cycles": 15,
     "voltage_v": 1.35,
-    "channel_configuration": "Dual-channel (à confirmer par test/placement)"
+    "channel_configuration": "Dual-channel recommandé : 1×4 Go + 1×8 Go par canal (12 Go par canal), à confirmer selon le placement réel"
   },
   "performance": {
     "benchmarks": [],
@@ -34,7 +34,7 @@
   },
   "compatibility": {
     "status": "installed",
-    "notes": "Les quatre modules sont déclarés installés. Les deux références sont des kits différents : la fréquence réellement appliquée et la stabilité doivent être vérifiées dans le BIOS et par un test mémoire. Le Ryzen 7 1700X est officiellement spécifié jusqu’à DDR4-2667 ; 3000 MT/s est un profil mémoire/overclocking, non garanti avec quatre DIMM mixtes."
+    "notes": "Les quatre modules sont déclarés installés. Pour équilibrer les canaux, placer si possible un module de 4 Go et un module de 8 Go sur chaque canal (12 Go par canal), en respectant le manuel de la carte mère. Les deux kits sont différents ; la fréquence réellement appliquée et la stabilité doivent être vérifiées dans le BIOS et par un test mémoire. Le Ryzen 7 1700X est officiellement spécifié jusqu’à DDR4-2667 ; 3000 MT/s est un profil mémoire/overclocking, non garanti avec quatre DIMM mixtes."
   },
   "asset": "",
   "sources": [
@@ -60,5 +60,5 @@
       "Confirmation du placement des modules dans les slots A2/B2/A1/B1"
     ]
   },
-  "notes": "RAM déclarée installée : 2 modules Ballistix Elite de 4 Go (BLE4G4D30AEEA.K8FD) et 2 modules CORSAIR VENGEANCE LED de 8 Go (CMU16GX4M2C3000C15), soit 24 Go au total. Les deux kits sont mélangés ; les valeurs DDR4-3000/CL15 sont des caractéristiques nominales des références, pas une confirmation des réglages actifs. Prix d'acquisition total communiqué pour la RAM : 50 €."
+  "notes": "RAM déclarée installée : 2 modules Ballistix Elite de 4 Go (BLE4G4D30AEEA.K8FD) et 2 modules CORSAIR VENGEANCE LED de 8 Go (CMU16GX4M2C3000C15), soit 24 Go au total. Les deux kits sont mélangés ; les valeurs DDR4-3000/CL15 sont des caractéristiques nominales des références, pas une confirmation des réglages actifs. Prix d'acquisition total communiqué pour la RAM : 50 €. Sur la carte mère ASUS TUF B450M-PLUS GAMING, équilibrer si possible les capacités entre les canaux (12 Go sur A et 12 Go sur B) afin de conserver le dual-channel sur toute la capacité."
 }
