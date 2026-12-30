@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.1",
+  "id": "RAM_CORSAIR_VENGEANCE_LED_16GB",
+  "category": "RAM",
+  "manufacturer": "CORSAIR",
+  "model": "2× CMU16GX4M2C3000C15 8 Go",
+  "full_name": "CORSAIR VENGEANCE LED DDR4 16 Go (2×8 Go)",
+  "status": "installed",
+  "specifications": {
+    "memory_type": "DDR4",
+    "modules": 2,
+    "capacity_gb": "16",
+    "module_groups": "2× CORSAIR VENGEANCE LED CMU16GX4M2C3000C15, 8 Go par module",
+    "rated_speed_mts": 3000,
+    "current_speed_mts": null,
+    "cas_latency_cycles": 15,
+    "voltage_v": 1.35,
+    "rgb": true,
+    "kit": "Kit distinct parmi les 24 Go installés"
+  },
+  "performance": {
+    "benchmarks": [],
+    "measurements": []
+  },
+  "pricing": {
+    "new_eur": null,
+    "used_eur": null,
+    "acquisition_eur": 17.5,
+    "shipping_eur": null,
+    "new_samples": [],
+    "used_samples": [],
+    "new_sample_count": 0,
+    "used_sample_count": 0,
+    "price_status": "unverified",
+    "accounting_note": "17,50 € attribués à titre de ventilation comptable du coût RAM global de 35 € inclus dans le lot de 200 €. Ce n'est pas un prix d'achat séparé constaté."
+  },
+  "compatibility": {
+    "status": "installed",
+    "notes": "Deux modules CORSAIR VENGEANCE LED de 8 Go chacun, soit 16 Go. Kit mélangé avec le kit Ballistix de 8 Go. DDR4-3000/CL15 nominal ; la fréquence active et la stabilité avec quatre DIMM mixtes doivent être vérifiées. Coût attribué 17,50 € uniquement pour conserver la somme globale RAM à 35 €."
+  },
+  "asset": "",
+  "sources": [
+    {
+      "name": "CORSAIR VENGEANCE LED CMU16GX4M2C3000C15",
+      "url": "https://www.corsair.com/ww/fr/p/memory/cmu16gx4m2c3000c15/vengeancea-led-16gb-2-x-8gb-ddr4-dram-3000mhz-c15-memory-kit-white-led-cmu16gx4m2c3000c15"
+    }
+  ],
+  "data_quality": {
+    "status": "partial",
+    "checked_at": "2026-12-30",
+    "missing": [
+      "Fréquence réellement utilisée après entraînement mémoire",
+      "Stabilité vérifiée par test mémoire",
+      "Confirmation du placement des modules dans les slots A2/B2/A1/B1"
+    ]
+  },
+  "notes": "Deux modules CORSAIR VENGEANCE LED de 8 Go chacun, soit 16 Go. Kit mélangé avec le kit Ballistix de 8 Go. DDR4-3000/CL15 nominal ; la fréquence active et la stabilité avec quatre DIMM mixtes doivent être vérifiées. Coût attribué 17,50 € uniquement pour conserver la somme globale RAM à 35 €."
+}
