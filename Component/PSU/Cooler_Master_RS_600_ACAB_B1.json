@@ -18,7 +18,7 @@
   "pricing": {
     "new_eur": null,
     "used_eur": null,
-    "acquisition_eur": null,
+    "acquisition_eur": 25,
     "shipping_eur": null
   },
   "compatibility": {
@@ -27,5 +27,5 @@
   },
   "sources": [],
   "asset": "",
-  "notes": "Modèle et puissance rapportés; vérifier l'étiquette avant installation d'un GPU très gourmand."
+  "notes": "Modèle et puissance rapportés; vérifier l'étiquette avant installation d'un GPU très gourmand. Prix d'acquisition attribué au sein du lot global de 200 € : 25 €."
 }
