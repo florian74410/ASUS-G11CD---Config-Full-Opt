@@ -31,3 +31,28 @@ Registre des achats réellement effectués pour le projet ASUS G11CD. Les coûts
 La fiche JSON comptabilise le prix du composant et les frais de transaction ensemble comme coût d'acquisition (21,70 €), puis la livraison séparément (7,49 €). Cela permet au tableau de bord et à l'export Excel de calculer le total réel sans confondre frais de transaction et livraison.
 
 **Précision :** il s'agit bien du modèle *ARCTIC Liquid Freezer II 240 RGB* (série II), et non du Liquid Freezer III. Les caractéristiques sont celles rapportées par l'annonce et n'ont pas été vérifiées physiquement. L'achat est confirmé, mais le kit de fixation, les accessoires et l'état du circuit restent à inspecter. L'installation dans le G11CD n'est pas encore confirmée.
+
+
+## Lot initial de composants — 200 €
+
+Le CPU, la carte mère, la RAM, le SSD NVMe et l'alimentation ont été achetés ensemble pour **200,00 €**. Pour suivre leur coût individuel dans l'inventaire, la répartition convenue est la suivante :
+
+| Composant | Coût imputé |
+| --- | ---: |
+| ASUS TUF B450M-PLUS GAMING | 70,00 € |
+| AMD Ryzen 7 1700X | 30,00 € |
+| RAM DDR4 24 Go (2× Ballistix 4 Go + 2× CORSAIR 8 Go) | 35,00 € |
+| Crucial P3 NVMe (capacité à confirmer) | 40,00 € |
+| Cooler Master RS-600-ACAB-B1 600 W | 25,00 € |
+| **Total du lot** | **200,00 €** |
+
+Il s'agit d'une ventilation comptable du prix global payé, et non de cinq prix d'achat séparés. Le SSD Crucial P3 est déjà compris dans ces 200 € : ne pas le compter une seconde fois. Sa capacité exacte reste à confirmer.
+
+## Récapitulatif des dépenses connues
+
+| Achat | Total payé |
+| --- | ---: |
+| Lot de cinq composants | 200,00 € |
+| Boîtier ASUS G11CD | 30,00 € |
+| ARCTIC Liquid Freezer II 240 RGB (prix, transaction et livraison) | 29,19 € |
+| **Total connu** | **259,19 €** |
