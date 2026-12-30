@@ -35,7 +35,7 @@ L'installation dans le châssis n'est pas encore validée. Les dimensions, la fi
 
 ## 📊 Export Excel facultatif
 
-`Configuration.xlsx` est régénéré à chaque ajout/changement de JSON par GitHub Actions ou localement :
+`Configuration.xlsx` est l'export de travail régénéré localement depuis les JSON. `Configuration_Catalogue.xlsx` est le classeur catalogue distinct, rafraîchi par GitHub Actions lors des changements de fiches :
 
 ```bash
 python3 -m pip install -r requirements.txt
