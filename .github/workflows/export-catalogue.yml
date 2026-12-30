@@ -5,6 +5,9 @@ on:
     paths:
       - 'Component/**/*.json'
       - 'scripts/export_catalogue.py'
+concurrency:
+  group: export-catalogue-${{ github.ref }}
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -14,6 +17,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref_name }}
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -26,5 +30,6 @@ jobs:
           git add Configuration_Catalogue.xlsx
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh Configuration_Catalogue.xlsx"
-            git push
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
           fi
