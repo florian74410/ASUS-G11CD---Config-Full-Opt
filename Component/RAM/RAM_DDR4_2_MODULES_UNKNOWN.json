@@ -2,17 +2,20 @@
   "schema_version": "1.1",
   "id": "RAM_DDR4_2_MODULES_UNKNOWN",
   "category": "RAM",
-  "manufacturer": "À identifier",
-  "model": "DDR4 — 2 barrettes, référence à confirmer",
-  "full_name": "RAM DDR4 — 2 barrettes (capacité et modèle à identifier)",
+  "manufacturer": "Ballistix / CORSAIR",
+  "model": "2× Ballistix Elite 4 Go + 2× CORSAIR VENGEANCE LED 8 Go",
+  "full_name": "RAM DDR4 24 Go — 2× Ballistix Elite 4 Go + 2× CORSAIR VENGEANCE LED 8 Go",
   "status": "installed",
   "specifications": {
     "memory_type": "DDR4",
-    "modules": 2,
-    "capacity_gb": null,
-    "speed_mts": null,
-    "cas_latency_cycles": null,
-    "module_type": "À confirmer"
+    "modules": 4,
+    "capacity_gb": 24,
+    "module_groups": "2× Ballistix BLE4G4D30AEEA.K8FD (4 Go chacune) + 2× CORSAIR VENGEANCE LED CMU16GX4M2C3000C15 (8 Go chacune)",
+    "rated_speed_mts": 3000,
+    "current_speed_mts": null,
+    "cas_latency_cycles": 15,
+    "voltage_v": 1.35,
+    "channel_configuration": "Dual-channel (à confirmer par test/placement)"
   },
   "performance": {
     "benchmarks": [],
@@ -30,21 +33,32 @@
     "price_status": "unverified"
   },
   "compatibility": {
-    "status": "unverified",
-    "notes": "L’ancien fichier Excel indique deux barrettes DDR4 installées, mais la capacité, la fréquence, la marque et la référence exacte restent à vérifier sur la machine."
+    "status": "installed",
+    "notes": "Les quatre modules sont déclarés installés. Les deux références sont des kits différents : la fréquence réellement appliquée et la stabilité doivent être vérifiées dans le BIOS et par un test mémoire. Le Ryzen 7 1700X est officiellement spécifié jusqu’à DDR4-2667 ; 3000 MT/s est un profil mémoire/overclocking, non garanti avec quatre DIMM mixtes."
   },
   "asset": "",
-  "sources": [],
+  "sources": [
+    {
+      "name": "Ballistix Elite DDR4 modules datasheet",
+      "url": "https://gzhls.at/blob/ldb/2/0/9/6/7e8c32aa79a97c1afe8adba1bbcb8e36b9a2.pdf"
+    },
+    {
+      "name": "CORSAIR VENGEANCE LED CMU16GX4M2C3000C15",
+      "url": "https://www.corsair.com/ww/fr/p/memory/cmu16gx4m2c3000c15/vengeancea-led-16gb-2-x-8gb-ddr4-dram-3000mhz-c15-memory-kit-white-led-cmu16gx4m2c3000c15"
+    },
+    {
+      "name": "AMD Ryzen 7 1700X specifications",
+      "url": "https://www.amd.com/fr/support/downloads/drivers.html/processors/ryzen/ryzen-1000-series/amd-ryzen-7-1700x.html"
+    }
+  ],
   "data_quality": {
     "status": "partial",
     "checked_at": "2026-12-30",
     "missing": [
-      "Capacité totale et capacité par module",
-      "Marque et référence exacte",
-      "Fréquence effective",
-      "Latence CAS",
-      "Photo ou identification physique"
+      "Fréquence réellement utilisée après entraînement mémoire",
+      "Stabilité vérifiée par test mémoire",
+      "Confirmation du placement des modules dans les slots A2/B2/A1/B1"
     ]
   },
-  "notes": "Fiche générique créée à partir de l’ancien inventaire Excel uniquement. Ne pas confondre avec l’objectif éventuel de 32 Go CL11. Prix d’acquisition communiqué : 50 €."
+  "notes": "RAM déclarée installée : 2 modules Ballistix Elite de 4 Go (BLE4G4D30AEEA.K8FD) et 2 modules CORSAIR VENGEANCE LED de 8 Go (CMU16GX4M2C3000C15), soit 24 Go au total. Les deux kits sont mélangés ; les valeurs DDR4-3000/CL15 sont des caractéristiques nominales des références, pas une confirmation des réglages actifs. Prix d'acquisition total communiqué pour la RAM : 50 €."
 }
