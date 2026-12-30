@@ -23,7 +23,7 @@
     "measurements": []
   },
   "pricing": {
-    "new_eur": 94.99,
+    "new_eur": 89.99,
     "used_eur": 45,
     "component_price_eur": 20,
     "transaction_fee_eur": 1.7,
@@ -34,7 +34,7 @@
     "accounting_note": "acquisition_eur includes the component price (20.00 EUR) and the secure transaction fee (1.70 EUR); shipping_eur is separate.",
     "new_price_source": "https://www.techpowerup.com/282430/arctic-announces-liquid-freezer-ii-240-rgb-and-240-a-rgb-aio-cpu-coolers",
     "used_price_source": "https://www.leboncoin.fr/ck/accessoires_informatique/aio-240/p-2",
-    "price_note": "Neuf d’époque : MSRP constructeur annoncé à 94,99 € pour la version 240 RGB en 2021. Occasion : estimation centrale de 45 €, sur la base d’annonces récentes de Liquid Freezer II 240 observées autour de 30–75 € ; la version RGB, l’état et le kit de fixation influent sur le prix.",
+    "price_note": "Neuf d’époque : MSRP constructeur annoncé à 89,99 € pour la version 240 RGB en 2021 ; une publication française (GinjFo) rapporte 94,99 €, d’où une variation selon la source/référence régionale. Occasion : estimation centrale de 45 €, sur la base d’annonces récentes de Liquid Freezer II 240 observées autour de 30–75 € ; la version RGB, l’état et le kit de fixation influent sur le prix.",
     "price_status": "estimated",
     "new_sample_count": 1,
     "used_sample_count": 3,
@@ -70,7 +70,7 @@
       "type": "historical_price",
       "name": "TechPowerUp — lancement ARCTIC Liquid Freezer II 240 RGB",
       "url": "https://www.techpowerup.com/282430/arctic-announces-liquid-freezer-ii-240-rgb-and-240-a-rgb-aio-cpu-coolers",
-      "note": "MSRP annoncé : 89,99 € pour 240 RGB? Vérifier la version exacte ; GinjFo indique 94,99 € pour la version RGB."
+      "note": "Annonce du lancement : MSRP rapporté de 89,99 € pour le modèle 240 RGB ; GinjFo rapporte 94,99 € dans son article français, donc divergence entre sources."
     },
     {
       "type": "historical_price",
