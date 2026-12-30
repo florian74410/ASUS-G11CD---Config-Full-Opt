@@ -19,7 +19,7 @@
   "pricing": {
     "new_eur": null,
     "used_eur": null,
-    "acquisition_eur": null,
+    "acquisition_eur": 100,
     "shipping_eur": null
   },
   "compatibility": {
@@ -28,5 +28,5 @@
   },
   "sources": [],
   "asset": "",
-  "notes": "Inventaire provisoire jusqu'à contrôle visuel."
+  "notes": "Inventaire provisoire jusqu'à contrôle visuel. Prix d'acquisition communiqué : 100 €."
 }
