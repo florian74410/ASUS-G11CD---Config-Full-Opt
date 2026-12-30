@@ -7,6 +7,7 @@
 - [x] Ajouter sa fiche JSON à la source de vérité du catalogue.
 - [x] Ajouter une page web « Projet & montage » et le plan détaillé d'installation.
 - [ ] Contrôler sur machine réelle la référence Motherboard, la fréquence/stabilité RAM, le NVMe et le GPU actuel.
+- [ ] Après démarrage stable, optimiser progressivement la RAM : relever la fréquence et les timings actifs, tester d'abord le profil XMP/DOCP, puis essayer des réglages manuels raisonnables si la stabilité le permet ; valider chaque étape par un test mémoire.
 - [ ] Photographier et mesurer le boîtier G11CD avant de décider où placer le radiateur de 240 mm.
 - [ ] Vérifier le kit AM4, les accessoires, l'état du circuit, la pompe et les ventilateurs.
 - [ ] Faire un montage à blanc ; aucune découpe avant validation des dimensions et des dégagements.
