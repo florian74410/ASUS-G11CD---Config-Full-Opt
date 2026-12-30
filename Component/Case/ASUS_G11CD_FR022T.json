@@ -24,13 +24,40 @@
     "new_eur": null,
     "used_eur": null,
     "acquisition_eur": 30,
-    "shipping_eur": null
+    "shipping_eur": null,
+    "new_price_source": "https://comparer-malin.fr/informatique/ordinateur-de-bureau/asus-g11cd-fr022t.html",
+    "used_price_source": null,
+    "price_note": "Le prix de référence de 799 € concerne le PC ASUS complet en 2017, pas le boîtier seul : il n’est donc pas réutilisé comme prix du châssis. Aucune moyenne d’occasion isolée et suffisamment fiable trouvée pour le boîtier seul ; prix d’achat réel conservé séparément.",
+    "price_status": "needs_component_specific_data",
+    "new_sample_count": 0,
+    "used_sample_count": 0,
+    "checked_at": "2026-12-30",
+    "new_price_checked_at": "2026-12-30",
+    "used_price_checked_at": "2026-12-30"
   },
   "compatibility": {
     "status": "installed",
     "notes": "Dimensions extérieures approximatives; mesure interne GPU/AIO obligatoire."
   },
-  "sources": [],
+  "sources": [
+    {
+      "type": "historical_price",
+      "name": "Comparer-Malin — ASUS G11CD-FR022T complet",
+      "url": "https://comparer-malin.fr/informatique/ordinateur-de-bureau/asus-g11cd-fr022t.html",
+      "note": "Prix de référence 799 € daté du 13/08/2017 pour l’ordinateur complet, pas pour le boîtier seul."
+    }
+  ],
   "asset": "",
-  "notes": "Panneau latéral ouvrant et projet écran ESP32 tactile. Prix d'acquisition communiqué : 30 €."
+  "notes": "Panneau latéral ouvrant et projet écran ESP32 tactile. Prix d'acquisition communiqué : 30 €.",
+  "images": [
+    {
+      "url": "https://static.fnac-static.com/multimedia/Images/FR/NR/59/49/75/7686489/1520-1/tsp20241021081648/ASUS-G11CD-FR022T-Tour-Core-i5-6400-jusqu-a-3-3-GHz-RAM-8-Go-HDD-1-To-DVD-SuperMulti-GF-GTX-950-Gigabit-Ethernet-Win-10-Familiale-64-bits-moniteur-aucun-gris-de-fer.jpg",
+      "label": "ASUS G11CD-FR022T — photo du boîtier d’origine",
+      "view": "front",
+      "source": "Fnac"
+    }
+  ],
+  "data_quality": {
+    "checked_at": "2026-12-30"
+  }
 }
