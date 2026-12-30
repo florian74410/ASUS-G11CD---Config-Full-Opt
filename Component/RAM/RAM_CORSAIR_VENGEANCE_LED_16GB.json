@@ -23,16 +23,22 @@
     "measurements": []
   },
   "pricing": {
-    "new_eur": null,
-    "used_eur": null,
+    "new_eur": 100,
+    "used_eur": 70,
     "acquisition_eur": 23.33,
     "shipping_eur": null,
     "new_samples": [],
     "used_samples": [],
-    "new_sample_count": 0,
-    "used_sample_count": 0,
-    "price_status": "unverified",
-    "accounting_note": "Ventilation comptable au prorata de la capacité : 16 Go sur 24 Go de RAM totale reçoivent 35 € × 16/24 = 23,33 € (arrondi au centime). Ce montant est attribué au kit pour conserver le coût RAM global à 35 € ; ce n'est pas un prix d'achat séparé constaté."
+    "new_sample_count": 1,
+    "used_sample_count": 3,
+    "price_status": "estimated",
+    "accounting_note": "Ventilation comptable au prorata de la capacité : 16 Go sur 24 Go de RAM totale reçoivent 35 € × 16/24 = 23,33 € (arrondi au centime). Ce montant est attribué au kit pour conserver le coût RAM global à 35 € ; ce n'est pas un prix d'achat séparé constaté.",
+    "new_price_source": "https://www.corsair.com/newsroom/press-release/corsair-lights-up-ddr4-with-new-vengeance-led-performance-memory",
+    "used_price_source": "https://www.leboncoin.fr/ck/ordinateurs/16-go-ram-ddr4",
+    "price_note": "Neuf d’époque : estimation européenne arrondie à 100 € à partir du MSRP de 89,99 $ annoncé pour le kit 16 Go DDR4-3000 en 2016 ; ce n’est pas un tarif français exact. Occasion : estimation de 70 €, en tenant compte des annonces actuelles de kits DDR4 16 Go autour de 50–80 € et de la prime éventuelle pour la série Vengeance LED.",
+    "checked_at": "2026-12-30",
+    "new_price_checked_at": "2026-12-30",
+    "used_price_checked_at": "2026-12-30"
   },
   "compatibility": {
     "status": "installed",
@@ -43,6 +49,18 @@
     {
       "name": "CORSAIR VENGEANCE LED CMU16GX4M2C3000C15",
       "url": "https://www.corsair.com/ww/fr/p/memory/cmu16gx4m2c3000c15/vengeancea-led-16gb-2-x-8gb-ddr4-dram-3000mhz-c15-memory-kit-white-led-cmu16gx4m2c3000c15"
+    },
+    {
+      "type": "historical_price",
+      "name": "CORSAIR — lancement Vengeance LED DDR4",
+      "url": "https://www.corsair.com/newsroom/press-release/corsair-lights-up-ddr4-with-new-vengeance-led-performance-memory",
+      "note": "Communiqué de lancement du 23/06/2016 ; prix catalogue américain annoncé pour les kits 16 Go, à convertir avec prudence en prix européen."
+    },
+    {
+      "type": "used_price",
+      "name": "Leboncoin — kits DDR4 16 Go d’occasion",
+      "url": "https://www.leboncoin.fr/ck/ordinateurs/16-go-ram-ddr4",
+      "note": "Annonces comparables consultées le 30/12/2026 ; prix d’annonces, non prix de ventes conclues."
     }
   ],
   "data_quality": {
@@ -54,5 +72,13 @@
       "Confirmation du placement des modules dans les slots A2/B2/A1/B1"
     ]
   },
-  "notes": "Deux modules CORSAIR VENGEANCE LED de 8 Go chacun, soit 16 Go. Kit mélangé avec le kit Ballistix de 8 Go. DDR4-3000/CL15 nominal ; la fréquence active et la stabilité avec quatre DIMM mixtes doivent être vérifiées. Coût attribué au prorata de capacité : 23,33 €."
+  "notes": "Deux modules CORSAIR VENGEANCE LED de 8 Go chacun, soit 16 Go. Kit mélangé avec le kit Ballistix de 8 Go. DDR4-3000/CL15 nominal ; la fréquence active et la stabilité avec quatre DIMM mixtes doivent être vérifiées. Coût attribué au prorata de capacité : 23,33 €.",
+  "images": [
+    {
+      "url": "https://img.ricardostatic.ch/images/4dd21d0f-2dd6-4972-9fb0-486f25a97342/t_1800x1350/corsair-vengeance-led-16gb-ddr4-ram-top-zustand",
+      "label": "CORSAIR VENGEANCE LED DDR4 — kit 16 Go",
+      "view": "front",
+      "source": "Ricardo"
+    }
+  ]
 }
