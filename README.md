@@ -16,6 +16,7 @@ Ouvrir **http://127.0.0.1:8765** dans Firefox. Pour arrêter : `Ctrl+C`.
 - Inventaire : tous les composants, recherche et filtres
 - Budget : acquisitions réelles et frais de livraison, sans confondre avec les offres
 - **Projet & montage** : suivi du watercooling, préparation du montage dans le G11CD et évolutions CPU envisagées
+- **Achats à installer** : composants achetés mais dont le montage n'est pas encore confirmé ; la RAM actuelle est signalée comme « à identifier » tant que ses références ne sont pas vérifiées
 - Une page par catégorie : CPU, GPU, Motherboard, NVMe, SDD, PSU, Extra, Case, RAM, Cooling
 - Clic sur un composant : caractéristiques, benchmarks, FPS, sources, prix et compatibilité
 - **Actualiser les JSON** : recharge toutes les fiches immédiatement, sans refaire le classeur
