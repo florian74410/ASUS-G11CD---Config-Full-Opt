@@ -17,16 +17,49 @@
     "measurements": []
   },
   "pricing": {
-    "new_eur": null,
-    "used_eur": null,
+    "new_eur": 101,
+    "used_eur": 60,
     "acquisition_eur": 70,
-    "shipping_eur": null
+    "shipping_eur": null,
+    "new_price_source": "https://www.profesionalreview.com/2018/08/08/nuevas-placas-asus-b450/",
+    "used_price_source": "https://www.leboncoin.fr/ck/accessoires_informatique/b450",
+    "price_note": "Neuf d’époque : environ 101 € rapportés pour ce modèle dans la gamme ASUS B450 en 2018 (référence européenne, prix indicatif). Occasion : estimation à 60 € à partir d’annonces B450 comparables, dont des cartes ASUS TUF proches ; le modèle exact et l’état font varier le prix.",
+    "price_status": "estimated",
+    "new_sample_count": 1,
+    "used_sample_count": 3,
+    "checked_at": "2026-12-30",
+    "new_price_checked_at": "2026-12-30",
+    "used_price_checked_at": "2026-12-30"
   },
   "compatibility": {
     "status": "unverified",
     "notes": "Modèle précédemment communiqué; vérifier l'inscription physique de la carte mère (autre variante mentionnée)."
   },
-  "sources": [],
+  "sources": [
+    {
+      "type": "historical_price",
+      "name": "Profesional Review — prix de la gamme ASUS B450",
+      "url": "https://www.profesionalreview.com/2018/08/08/nuevas-placas-asus-b450/",
+      "note": "Prix indicatif rapporté pour la TUF B450M-PLUS GAMING en 2018 : environ 101 €."
+    },
+    {
+      "type": "used_price",
+      "name": "Leboncoin — cartes mères B450 d’occasion",
+      "url": "https://www.leboncoin.fr/ck/accessoires_informatique/b450",
+      "note": "Comparables consultés le 30/12/2026 ; annonces observées entre environ 45 et 85 €, selon modèle et état."
+    }
+  ],
   "asset": "",
-  "notes": "Inventaire provisoire jusqu'à contrôle visuel. Prix d'acquisition attribué au sein du lot global de 200 € : 70 €."
+  "notes": "Inventaire provisoire jusqu'à contrôle visuel. Prix d'acquisition attribué au sein du lot global de 200 € : 70 €.",
+  "images": [
+    {
+      "url": "https://www.asus.com/media/global/gallery/DvKDbq2JfSCYnTIi_setting_xxx_0_90_end_2000.png",
+      "label": "ASUS TUF B450M-PLUS GAMING — vue officielle",
+      "view": "front",
+      "source": "ASUS"
+    }
+  ],
+  "data_quality": {
+    "checked_at": "2026-12-30"
+  }
 }
