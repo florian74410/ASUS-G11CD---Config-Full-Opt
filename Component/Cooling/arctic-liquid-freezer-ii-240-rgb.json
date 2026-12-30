@@ -10,21 +10,37 @@
     "cooler_type": "AIO liquid CPU cooler",
     "radiator_size_mm": 240,
     "lighting": "RGB (reported by the listing)",
-    "supported_sockets_announced": ["AM4", "AM5"],
+    "supported_sockets_announced": [
+      "AM4",
+      "AM5"
+    ],
     "mounting_hardware_verified": false,
     "physical_condition_verified": false
   },
-  "performance": {"benchmarks": [], "gaming_fps": [], "measurements": []},
+  "performance": {
+    "benchmarks": [],
+    "gaming_fps": [],
+    "measurements": []
+  },
   "pricing": {
-    "new_eur": null,
-    "used_eur": null,
-    "component_price_eur": 20.0,
+    "new_eur": 94.99,
+    "used_eur": 45,
+    "component_price_eur": 20,
     "transaction_fee_eur": 1.7,
     "acquisition_eur": 21.7,
     "shipping_eur": 7.49,
     "total_paid_eur": 29.19,
     "currency": "EUR",
-    "accounting_note": "acquisition_eur includes the component price (20.00 EUR) and the secure transaction fee (1.70 EUR); shipping_eur is separate."
+    "accounting_note": "acquisition_eur includes the component price (20.00 EUR) and the secure transaction fee (1.70 EUR); shipping_eur is separate.",
+    "new_price_source": "https://www.techpowerup.com/282430/arctic-announces-liquid-freezer-ii-240-rgb-and-240-a-rgb-aio-cpu-coolers",
+    "used_price_source": "https://www.leboncoin.fr/ck/accessoires_informatique/aio-240/p-2",
+    "price_note": "Neuf d’époque : MSRP constructeur annoncé à 94,99 € pour la version 240 RGB en 2021. Occasion : estimation centrale de 45 €, sur la base d’annonces récentes de Liquid Freezer II 240 observées autour de 30–75 € ; la version RGB, l’état et le kit de fixation influent sur le prix.",
+    "price_status": "estimated",
+    "new_sample_count": 1,
+    "used_sample_count": 3,
+    "checked_at": "2026-12-30",
+    "new_price_checked_at": "2026-12-30",
+    "used_price_checked_at": "2026-12-30"
   },
   "purchase": {
     "platform": "Leboncoin",
@@ -38,7 +54,10 @@
   "compatibility": {
     "status": "to_verify",
     "current_cpu": "AMD Ryzen 7 1700X",
-    "planned_cpus": ["AMD Ryzen 5 5600X", "AMD Ryzen 7 5700X3D"],
+    "planned_cpus": [
+      "AMD Ryzen 5 5600X",
+      "AMD Ryzen 7 5700X3D"
+    ],
     "notes": "Advertised AM4/AM5 compatibility and the actual presence of the correct AM4 mounting kit have not been physically verified. Case clearance and motherboard/BIOS compatibility for any future CPU must be checked separately."
   },
   "sources": [
@@ -46,8 +65,37 @@
       "type": "purchase_record",
       "url": "https://www.leboncoin.fr/compte/part/mes-transactions",
       "note": "Transaction details supplied for the completed purchase; product condition and included accessories have not been independently inspected."
+    },
+    {
+      "type": "historical_price",
+      "name": "TechPowerUp — lancement ARCTIC Liquid Freezer II 240 RGB",
+      "url": "https://www.techpowerup.com/282430/arctic-announces-liquid-freezer-ii-240-rgb-and-240-a-rgb-aio-cpu-coolers",
+      "note": "MSRP annoncé : 89,99 € pour 240 RGB? Vérifier la version exacte ; GinjFo indique 94,99 € pour la version RGB."
+    },
+    {
+      "type": "historical_price",
+      "name": "GinjFo — prix de lancement Liquid Freezer II 240 RGB",
+      "url": "https://www.ginjfo.com/actualites/composants/refroidissement/artic-annonce-ses-aio-liquid-freezer-ii-240-a-rgb-et-rgb-20210520",
+      "note": "Prix publié de 94,99 € pour le modèle 240 RGB en mai 2021."
+    },
+    {
+      "type": "used_price",
+      "name": "Leboncoin — AIO 240 mm d’occasion",
+      "url": "https://www.leboncoin.fr/ck/accessoires_informatique/aio-240/p-2",
+      "note": "Annonces Liquid Freezer II 240 consultées le 30/12/2026 ; prix d’annonces, non transactions conclues."
     }
   ],
   "notes": "Second-hand purchase for the ASUS G11CD project. Exact product is the Liquid Freezer II 240 RGB, not the Liquid Freezer III. Intended for the current Ryzen 7 1700X and possibly a future Ryzen 5 5600X or Ryzen 7 5700X3D. Installation in the G11CD is not yet confirmed. Measure the case and perform a dry fit before any chassis modification. Verify pump, fans, radiator, tubing, mounting kit, and temperatures after installation.",
-  "asset": null
+  "asset": null,
+  "images": [
+    {
+      "url": "https://gitec.ge/images/thumbs/0065885_acfre00098a.jpeg",
+      "label": "ARCTIC Liquid Freezer II 240 RGB — photo produit",
+      "view": "front",
+      "source": "Gitec"
+    }
+  ],
+  "data_quality": {
+    "checked_at": "2026-12-30"
+  }
 }
