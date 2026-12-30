@@ -17,16 +17,49 @@
   },
   "pricing": {
     "new_eur": null,
-    "used_eur": null,
+    "used_eur": 30,
     "acquisition_eur": 25,
     "shipping_eur": null,
-    "accounting_note": "Coût attribué de 25 € dans le lot global de 200 € (CPU 30 €, RAM 35 €, carte mère 70 €, NVMe 40 €)."
+    "accounting_note": "Coût attribué de 25 € dans le lot global de 200 € (CPU 30 €, RAM 35 €, carte mère 70 €, NVMe 40 €).",
+    "new_price_source": null,
+    "used_price_source": "https://dstockmicro.com/fr/alimentations/45790-alimentation-cooler-master-rs-600-acab-b1-600w.html",
+    "price_note": "Prix neuf d’époque non établi de façon fiable pour cette ancienne référence. Occasion : estimation indicative de 30 €, entre une annonce professionnelle d’occasion à 40 € et une valeur privée généralement plus basse ; vérifier l’état, l’étiquette et les câbles avant toute utilisation avec un GPU gourmand.",
+    "price_status": "partially_estimated",
+    "new_sample_count": 0,
+    "used_sample_count": 1,
+    "checked_at": "2026-12-30",
+    "new_price_checked_at": "2026-12-30",
+    "used_price_checked_at": "2026-12-30"
   },
   "compatibility": {
     "status": "installed",
     "notes": "Deux connecteurs PCIe 6+2 rapportés, vérifier disponibilité réelle sous charge."
   },
-  "sources": [],
+  "sources": [
+    {
+      "type": "used_price",
+      "name": "Dstockmicro — Cooler Master RS-600-ACAB-B1 d’occasion",
+      "url": "https://dstockmicro.com/fr/alimentations/45790-alimentation-cooler-master-rs-600-acab-b1-600w.html",
+      "note": "Offre professionnelle d’occasion affichée à 40 € lors de la consultation du 30/12/2026."
+    },
+    {
+      "type": "product_image",
+      "name": "Cooler Master — B600 ver.2",
+      "url": "https://www.coolermaster.com/en-global/products/b600-ver-2/",
+      "note": "Photo constructeur de la gamme B600 ver.2 ; confirmer l’étiquette du bloc possédé."
+    }
+  ],
   "asset": "",
-  "notes": "Modèle et puissance rapportés; vérifier l'étiquette avant installation d'un GPU très gourmand. Prix d'acquisition attribué au sein du lot global de 200 € : 25 €."
+  "notes": "Modèle et puissance rapportés; vérifier l'étiquette avant installation d'un GPU très gourmand. Prix d'acquisition attribué au sein du lot global de 200 € : 25 €.",
+  "images": [
+    {
+      "url": "https://a.storyblok.com/f/281110/1ebaa59882/b600-v2-1.png/m/960x0/smart",
+      "label": "Cooler Master B600 ver.2 — photo constructeur de la gamme",
+      "view": "front",
+      "source": "Cooler Master"
+    }
+  ],
+  "data_quality": {
+    "checked_at": "2026-12-30"
+  }
 }
