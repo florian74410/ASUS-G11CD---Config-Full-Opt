@@ -30,7 +30,8 @@
     "used_samples": [],
     "new_sample_count": 0,
     "used_sample_count": 0,
-    "price_status": "unverified"
+    "price_status": "unverified",
+    "accounting_note": "Coût attribué de 35 € dans le lot global de 200 € (CPU 30 €, carte mère 70 €, NVMe 40 €, alimentation 25 €)."
   },
   "compatibility": {
     "status": "installed",
@@ -60,5 +61,5 @@
       "Confirmation du placement des modules dans les slots A2/B2/A1/B1"
     ]
   },
-  "notes": "RAM déclarée installée : 2 modules Ballistix Elite de 4 Go (BLE4G4D30AEEA.K8FD) et 2 modules CORSAIR VENGEANCE LED de 8 Go (CMU16GX4M2C3000C15), soit 24 Go au total. Les deux kits sont mélangés ; les valeurs DDR4-3000/CL15 sont des caractéristiques nominales des références, pas une confirmation des réglages actifs. Prix d'acquisition total communiqué pour la RAM : 50 €. Sur la carte mère ASUS TUF B450M-PLUS GAMING, équilibrer si possible les capacités entre les canaux (12 Go sur A et 12 Go sur B) afin de conserver le dual-channel sur toute la capacité."
+  "notes": "RAM déclarée installée : 2 modules Ballistix Elite de 4 Go (BLE4G4D30AEEA.K8FD) et 2 modules CORSAIR VENGEANCE LED de 8 Go (CMU16GX4M2C3000C15), soit 24 Go au total. Les deux kits sont mélangés ; les valeurs DDR4-3000/CL15 sont des caractéristiques nominales des références, pas une confirmation des réglages actifs. Prix d'acquisition attribué au sein du lot global de 200 € : 35 €. Sur la carte mère ASUS TUF B450M-PLUS GAMING, équilibrer si possible les capacités entre les canaux (12 Go sur A et 12 Go sur B) afin de conserver le dual-channel sur toute la capacité."
 }
