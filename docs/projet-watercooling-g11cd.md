@@ -23,7 +23,7 @@ Le coût d'acquisition dans le JSON inclut le composant et les frais de transact
 
 ## Mémoire vive actuelle
 
-La configuration actuelle ne contient pas encore de fiche fiable pour la RAM installée : capacité totale, nombre de barrettes, fréquence et référence exacte sont **à identifier**. Ne pas déduire ces informations des neuf références RAM du catalogue, qui sont des fiches de composants candidates et ne prouvent pas ce qui est monté dans le PC. Compléter cette section après vérification sur la machine.
+La RAM installée est désormais identifiée dans [sa fiche JSON](../Component/RAM/RAM_DDR4_2_MODULES_UNKNOWN.json) : **24 Go au total sur quatre barrettes** — 2× Ballistix Elite BLE4G4D30AEEA.K8FD de 4 Go et 2× CORSAIR VENGEANCE LED CMU16GX4M2C3000C15 de 8 Go. Les deux kits sont mélangés. Leurs références sont annoncées DDR4-3000, mais la fréquence active et la stabilité avec quatre DIMM sur le Ryzen 7 1700X restent à vérifier. Le processeur est officiellement spécifié jusqu’à DDR4-2667 ; le profil 3000 MT/s dépend du BIOS, de la carte mère et de la stabilité réelle.
 
 ## Processeurs envisagés
 
