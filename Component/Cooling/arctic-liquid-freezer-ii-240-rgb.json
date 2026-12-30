@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "id": "arctic-liquid-freezer-ii-240-rgb-leboncoin-2026",
+  "full_name": "ARCTIC Liquid Freezer II 240 RGB",
+  "manufacturer": "ARCTIC",
+  "model": "Liquid Freezer II 240 RGB",
+  "category": "Cooling",
+  "status": "purchased",
+  "specifications": {
+    "cooler_type": "AIO liquid CPU cooler",
+    "radiator_size_mm": 240,
+    "lighting": "RGB (reported by the listing)",
+    "supported_sockets_announced": ["AM4", "AM5"],
+    "mounting_hardware_verified": false,
+    "physical_condition_verified": false
+  },
+  "performance": {"benchmarks": [], "gaming_fps": [], "measurements": []},
+  "pricing": {
+    "new_eur": null,
+    "used_eur": null,
+    "component_price_eur": 20.0,
+    "transaction_fee_eur": 1.7,
+    "acquisition_eur": 21.7,
+    "shipping_eur": 7.49,
+    "total_paid_eur": 29.19,
+    "currency": "EUR",
+    "accounting_note": "acquisition_eur includes the component price (20.00 EUR) and the secure transaction fee (1.70 EUR); shipping_eur is separate."
+  },
+  "purchase": {
+    "platform": "Leboncoin",
+    "transaction_date": "2026-12-20",
+    "parcel_collected_date": "2026-12-19",
+    "seller_display_name": "Yoann",
+    "transaction_reference": "383674742",
+    "transaction_url": "https://www.leboncoin.fr/compte/part/mes-transactions",
+    "listing_image_url": "https://img.leboncoin.fr/api/v1/lbcpb1/images/a4/0f/68/a40f687a2bdd2e7ba9cbbd843263425c24a0adef.jpg?rule=ad-thumb"
+  },
+  "compatibility": {
+    "status": "to_verify",
+    "current_cpu": "AMD Ryzen 7 1700X",
+    "planned_cpus": ["AMD Ryzen 5 5600X", "AMD Ryzen 7 5700X3D"],
+    "notes": "Advertised AM4/AM5 compatibility and the actual presence of the correct AM4 mounting kit have not been physically verified. Case clearance and motherboard/BIOS compatibility for any future CPU must be checked separately."
+  },
+  "sources": [
+    {
+      "type": "purchase_record",
+      "url": "https://www.leboncoin.fr/compte/part/mes-transactions",
+      "note": "Transaction details supplied for the completed purchase; product condition and included accessories have not been independently inspected."
+    }
+  ],
+  "notes": "Second-hand purchase for the ASUS G11CD project. Exact product is the Liquid Freezer II 240 RGB, not the Liquid Freezer III. Intended for the current Ryzen 7 1700X and possibly a future Ryzen 5 5600X or Ryzen 7 5700X3D. Installation in the G11CD is not yet confirmed. Measure the case and perform a dry fit before any chassis modification. Verify pump, fans, radiator, tubing, mounting kit, and temperatures after installation.",
+  "asset": null
+}
