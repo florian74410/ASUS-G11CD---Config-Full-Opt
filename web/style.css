@@ -262,3 +262,13 @@ body.detail-open{overflow:hidden}
 
 .cfg-qty{display:flex;gap:3px;align-items:center;font-size:9px;color:var(--muted);white-space:nowrap}.cfg-qty input{width:40px;padding:5px 3px;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:6px;font:11px ui-monospace,monospace}.cfg-head #cfg-import{white-space:nowrap}
 @media(max-width:650px){.cfg-selected{flex-wrap:wrap}.cfg-selected-name{flex-basis:calc(100% - 40px)}.cfg-qty{margin-left:27px}}
+
+/* Dashboard polish: catalogue quality, sorting and export controls */
+.section-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.quality-panel{margin-top:22px}
+.quality-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.quality-item{display:flex;flex-direction:column;gap:5px;padding:17px;border:1px solid var(--line);border-radius:12px;background:var(--card2)}
+.quality-item strong{font-size:27px;line-height:1.2;color:var(--accent)}
+.quality-item span{font-size:12px;color:var(--muted)}
+.filters .small-action{min-height:42px}
+@media(max-width:650px){.quality-grid{grid-template-columns:1fr}.section-actions{justify-content:flex-end}}
