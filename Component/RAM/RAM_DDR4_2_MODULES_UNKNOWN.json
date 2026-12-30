@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.1",
+  "id": "RAM_DDR4_2_MODULES_UNKNOWN",
+  "category": "RAM",
+  "manufacturer": "À identifier",
+  "model": "DDR4 — 2 barrettes, référence à confirmer",
+  "full_name": "RAM DDR4 — 2 barrettes (capacité et modèle à identifier)",
+  "status": "installed",
+  "specifications": {
+    "memory_type": "DDR4",
+    "modules": 2,
+    "capacity_gb": null,
+    "speed_mts": null,
+    "cas_latency_cycles": null,
+    "module_type": "À confirmer"
+  },
+  "performance": {
+    "benchmarks": [],
+    "measurements": []
+  },
+  "pricing": {
+    "new_eur": null,
+    "used_eur": null,
+    "acquisition_eur": 50,
+    "shipping_eur": null,
+    "new_samples": [],
+    "used_samples": [],
+    "new_sample_count": 0,
+    "used_sample_count": 0,
+    "price_status": "unverified"
+  },
+  "compatibility": {
+    "status": "unverified",
+    "notes": "L’ancien fichier Excel indique deux barrettes DDR4 installées, mais la capacité, la fréquence, la marque et la référence exacte restent à vérifier sur la machine."
+  },
+  "asset": "",
+  "sources": [],
+  "data_quality": {
+    "status": "partial",
+    "checked_at": "2026-12-30",
+    "missing": [
+      "Capacité totale et capacité par module",
+      "Marque et référence exacte",
+      "Fréquence effective",
+      "Latence CAS",
+      "Photo ou identification physique"
+    ]
+  },
+  "notes": "Fiche générique créée à partir de l’ancien inventaire Excel uniquement. Ne pas confondre avec l’objectif éventuel de 32 Go CL11. Prix d’acquisition communiqué : 50 €."
+}
