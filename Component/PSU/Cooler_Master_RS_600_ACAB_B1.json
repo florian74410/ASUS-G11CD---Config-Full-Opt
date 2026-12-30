@@ -19,7 +19,8 @@
     "new_eur": null,
     "used_eur": null,
     "acquisition_eur": 25,
-    "shipping_eur": null
+    "shipping_eur": null,
+    "accounting_note": "Coût attribué de 25 € dans le lot global de 200 € (CPU 30 €, RAM 35 €, carte mère 70 €, NVMe 40 €)."
   },
   "compatibility": {
     "status": "installed",
